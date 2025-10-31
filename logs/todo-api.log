@@ -1,0 +1,25 @@
+[entrypoint] 2025-10-31T10:21:28Z - Démarrage de todo-api
+{"timestamp":"2025-10-31 10:21:29,464","level":"INFO","logger":"uvicorn.error","message":"Started server process [1]"}
+{"timestamp":"2025-10-31 10:21:29,464","level":"INFO","logger":"uvicorn.error","message":"Waiting for application startup."}
+{"timestamp":"2025-10-31 10:21:29,464","level":"INFO","logger":"uvicorn.error","message":"Application startup complete."}
+{"timestamp":"2025-10-31 10:21:29,465","level":"INFO","logger":"uvicorn.error","message":"Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)"}
+{"timestamp":"2025-10-31 10:21:36,249","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:25803 - "GET /health HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 10:21:36,278","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:40227 - "POST /todos HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 10:21:36,297","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:25033 - "GET /todos HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 10:21:58,045","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:32569 - "GET /health HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 10:21:58,180","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:32569 - "GET /favicon.ico HTTP/1.1" 404"}
+{"timestamp":"2025-10-31 10:22:48,204","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:59604 - "GET /todos HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 10:22:49,769","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:19929 - "GET /todo HTTP/1.1" 404"}
+{"timestamp":"2025-10-31 10:22:52,216","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:19929 - "GET /todos HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 10:22:53,282","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:19929 - "GET /todoss HTTP/1.1" 404"}
+{"timestamp":"2025-10-31 10:22:54,764","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:55316 - "GET /todo HTTP/1.1" 404"}
+{"timestamp":"2025-10-31 10:22:55,912","level":"INFO","logger":"uvicorn.access","message":"192.168.65.1:55316 - "GET /todos HTTP/1.1" 200"}
+{"timestamp":"2025-10-31 10:23:38,064","level":"INFO","logger":"uvicorn.error","message":"Shutting down"}
+{"timestamp":"2025-10-31 10:23:38,168","level":"INFO","logger":"uvicorn.error","message":"Waiting for application shutdown."}
+{"timestamp":"2025-10-31 10:23:38,176","level":"INFO","logger":"uvicorn.error","message":"Application shutdown complete."}
+{"timestamp":"2025-10-31 10:23:38,176","level":"INFO","logger":"uvicorn.error","message":"Finished server process [1]"}
+[entrypoint] 2025-10-31T10:23:38Z - Démarrage de todo-api
+{"timestamp":"2025-10-31 10:23:39,478","level":"INFO","logger":"uvicorn.error","message":"Started server process [1]"}
+{"timestamp":"2025-10-31 10:23:39,478","level":"INFO","logger":"uvicorn.error","message":"Waiting for application startup."}
+{"timestamp":"2025-10-31 10:23:39,478","level":"INFO","logger":"uvicorn.error","message":"Application startup complete."}
+{"timestamp":"2025-10-31 10:23:39,479","level":"INFO","logger":"uvicorn.error","message":"Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)"}
